@@ -1,5 +1,5 @@
-# Novel-Design-Strategy-for-Electrolyte-Selection-in-Lithium-Metal-Batteries-and-Beyond
-The repository contains the source codes and the raw data used in the paper titled "Novel Design Strategy for Electrolyte Selection in Lithium Metal Batteries and Beyond".  
+# Novel-Design-Strategy-for-Electrolyte-Selection-in-Lithium-Metal-Batteries
+The repository contains the source codes and the raw data used in the paper titled "Novel Design Strategy for Electrolyte Selection in Lithium Metal Batteries".  
 In particular, the repository provides the source code required to reproduce the computational analyses presented in the paper.
 # Workflow
 The analysis consists of three steps:
